@@ -1,3 +1,5 @@
 coverage/
 playwright-report/
-test-results/.scannerwork/
+test-results/
+.scannerwork/
+
