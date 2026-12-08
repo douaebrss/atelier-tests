@@ -2,5 +2,4 @@
 playwright-report/
 test-results/
 .scannerwork/
-
-.scannerwork/
+node_modules/
